@@ -4,7 +4,7 @@ Public CDN-backed assets for the SkynetLabs GitHub-growth content pack (Septembe
 
 ## Status
 
-Last reviewed: October 2026 · release v2026.10
+Last reviewed: November 2026 · release v2026.11
 
 Served via **jsDelivr**, not `raw.githubusercontent.com`. That distinction matters:
 raw GitHub serves media as `application/octet-stream`, which social schedulers reject

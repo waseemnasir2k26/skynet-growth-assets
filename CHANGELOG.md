@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file.
 
+## [2026.11] - 2026-12-01
+
+- November 2026 maintenance release (2026-12-01): documentation only, no code changes. Last code commit: 2026-09-02.
+- Security: full-history secret scan (gitleaks) found no live secrets; Dependabot alerts and security-update pull requests are now on.
+- Backup: full mirror of the repository verified on 2026-11-30.
+
 ## [2026.10] - 2026-10-12
 
 - Public CDN-origin asset repo for the SkynetLabs GitHub-growth content pack: 29 cards in `cards/`, 12 pins in `pins/` and 12 files in `video/` (six shorts with matching covers), served through jsDelivr.
